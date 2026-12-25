@@ -33,7 +33,7 @@ from datetime import datetime
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from minimqtt import MiniMQTT  # noqa: E402
 
-VERSION = "1.1.0"
+VERSION = "1.2.0"
 PLUGIN = "energyflow"
 # Pfade: Die Platzhalter REPLACELB... ersetzt der LoxBerry-Installer bei der Installation.
 LBHOME = os.environ.get("LBHOMEDIR") or "REPLACELBHOMEDIR"

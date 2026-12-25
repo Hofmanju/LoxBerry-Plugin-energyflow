@@ -71,6 +71,18 @@ wie unter „Gültigkeit von MQTT-Werten“ eingestellt (Standard 48 h), und üb
 **Berechnung:** Haus = Netzbezug − Einspeisung + PV + Speicher-Entladung − Speicher-Ladung − Wallbox − Wärmepumpe.
 Laden des Fahrzeugs und Wärmepumpe zählen bei der Autarkie als Verbrauch.
 
+## Moderne und klassische Ansicht
+
+Unter `http://<LoxBerry>/plugins/energyflow/` wählt der Browser selbst die passende Ansicht:
+
+| Ansicht | Geräte | fest vorgeben |
+|---|---|---|
+| modern | iPad, iPhone, Desktop mit aktuellem Browser (Safari/iOS ab 15.4) | `/plugins/energyflow/index.php?view=modern` |
+| klassisch | ältere Geräte, z. B. iPad 3 mit iOS 9 | `/plugins/energyflow/index.php?view=classic` |
+
+Die moderne Ansicht hat eigene Dateien (`assets/modern.js`, `assets/modern.css`); beide nutzen dieselbe Datenquelle.
+Über den Knopf oben rechts lassen sich hell/dunkel und „Hängt an der Wand“ (Abdunkeln, Pixelverschiebung) je Gerät einstellen.
+
 ## Wand-Tablet (auch altes iPad)
 
 1. Einstellungen → Visualisierung → **„Ansicht ohne Login freigeben“** einschalten und speichern.
@@ -78,7 +90,7 @@ Laden des Fahrzeugs und Wärmepumpe zählen bei der Autarkie als Verbrauch.
    von dort gestartet läuft die Anzeige im Vollbild ohne Safari-Leisten.
 3. **Automatische Sperre → Nie** und am besten **Geführter Zugriff** (Bedienungshilfen) einschalten, Tablet am Netzteil lassen.
 
-Die Seite ist bewusst schlicht gebaut (ES5, kein CSS-Grid, keine CSS-Variablen) und läuft so auch mit Safari auf iOS 9.
+Die klassische Ansicht ist bewusst schlicht gebaut (ES5, kein CSS-Grid, keine CSS-Variablen) und läuft so auch mit Safari auf iOS 9.
 Die **sparsame Darstellung** (ohne Leuchteffekt, 30 statt 60 Bilder pro Sekunde) schaltet sich auf älteren Geräten automatisch ein;
 `?lite=1` bzw. `?lite=0` an der Adresse erzwingt sie. Der **Nachtmodus** dunkelt die Anzeige in einem einstellbaren Zeitraum ab,
 Antippen weckt sie für eine Minute.

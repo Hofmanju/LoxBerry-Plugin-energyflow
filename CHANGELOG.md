@@ -1,5 +1,13 @@
 # Änderungen
 
+## 1.2.0 – noch nicht veröffentlicht
+- **Moderne Ansicht für aktuelle iPads, iPhones und Browser** (ab iOS/Safari 15.4): eigene Darstellung für iPad quer, iPad hoch
+  und iPhone, Ströme laufen als Bänder direkt von der Quelle zum Verbraucher, Verlauf der letzten 24 Stunden als Bilanz
+  (oben Herkunft, unten Verwendung), Details per Antippen, hell und dunkel.
+- Die bisherige Vollbild-Ansicht bleibt als **klassische Ansicht** für alte Geräte (z. B. iPad 3 mit iOS 9) unverändert erhalten.
+- Die Adresse bleibt gleich: Der Browser wählt die passende Ansicht. Fest vorgeben mit `?view=modern` oder `?view=classic`.
+- Abdunkeln und Pixelverschiebung gelten auch in der modernen Ansicht; auf Tablets an, auf Telefonen aus, am Gerät umschaltbar.
+
 ## 1.1.0 – 18.12.2026
 - **Abdunkeln über Loxone:** Die Wandanzeige lässt sich über ein MQTT-Topic oder einen Loxone-Wert abdunkeln (1 = dunkel, 0 = hell),
   z. B. gesteuert über Präsenz. Das Signal hat Vorrang vor dem Zeitplan; ohne gültigen Wert gilt der Zeitplan. Antippen weckt weiterhin für eine Minute.

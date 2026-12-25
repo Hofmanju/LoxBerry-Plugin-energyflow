@@ -16,7 +16,7 @@ $ef_token = ef_token();
 $ef_cfg = ef_load_config();
 $ef_msgs = [];
 $ef_errs = [];
-$EF_V = "1.1.0";
+$EF_V = "1.2.0";
 
 // ------------------------------------------------------------------ Einstellungen sichern (Download)
 if ($ef_page === "settings" && isset($_GET["export"]) && ef_check_token($_GET["token"] ?? "")) {
@@ -262,9 +262,9 @@ function efCopy(id, btn) {
 <div id="ef-app"></div>
 <script>ENERGYFLOW.init({mode: <?= json_encode($ef_page) ?>, state: "ajax.php?action=state", history: "ajax.php?action=history"});</script>
 <?php if ($ef_page === "flow"): ?>
-<div class="ef-root ef-set" style="margin-top:12px"><div class="ef-card"><h3>Vollbild für Wand-Tablet</h3>
+<div class="ef-root ef-set" style="margin-top:12px"><div class="ef-card"><h3>Vollbild für Wand-Tablet, iPad und iPhone</h3>
 <?= ef_copy_url("/admin/plugins/energyflow/kiosk.php", "Vollbild-Ansicht mit LoxBerry-Login") ?>
-<?php if ($ef_cfg["visu"]["public"]): ?><?= ef_copy_url("/plugins/energyflow/", "Vollbild-Ansicht ohne Login (z. B. altes iPad an der Wand)") ?>
+<?php if ($ef_cfg["visu"]["public"]): ?><?= ef_copy_url("/plugins/energyflow/", "Vollbild-Ansicht ohne Login (Wand-Tablet, iPad, iPhone)") ?>
 <?php else: ?><p class="hint">Für ein Tablet an der Wand empfiehlt sich die Ansicht ohne Login: Einstellungen → Visualisierung → „Ansicht ohne Login“.</p><?php endif; ?>
 </div></div>
 <?php endif; ?>
@@ -451,9 +451,10 @@ echo ef_src_block("Wärmepumpe", "heatpump", "hp", $hp, [
   </div>
   <p class="hint"><a href="#" data-role="none" onclick="Array.prototype.forEach.call(document.querySelectorAll('.colors input'),function(i){i.value=i.getAttribute('data-default')});return false" style="color:#b9c4ff">Standardfarben einsetzen</a> (danach „Speichern“).</p>
 
-  <label class="l">Vollbild für Wand-Tablet</label>
+  <label class="l">Vollbild für Wand-Tablet, iPad und iPhone</label>
   <label class="cb"><input data-role="none" type="checkbox" name="visu_public" value="1" <?= $chk($ef_cfg["visu"]["public"]) ?>> Ansicht ohne Login freigeben (für ein Tablet an der Wand)</label>
   <?= ef_copy_url("/plugins/energyflow/", "Adresse ohne Login (erst nach „Speichern“ aktiv)") ?>
+  <p class="hint">Aktuelle iPads, iPhones und Browser öffnen automatisch die moderne Ansicht, ältere Geräte (z. B. iPad 3) die klassische. Fest vorgeben: <code>index.php?view=modern</code> bzw. <code>index.php?view=classic</code> an die Adresse ohne Login anhängen.</p>
   <p class="hint">Jeder im Heimnetz kann dann die Energiewerte sehen. Einstellungen bleiben geschützt.</p>
   <div class="row">
     <div><label class="l" for="kiosk_lite">Sparsame Darstellung</label>
