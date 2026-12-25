@@ -1,6 +1,6 @@
 # Änderungen
 
-## 1.2.0 – noch nicht veröffentlicht
+## 1.2.0 – 25.12.2026
 - **Moderne Ansicht für aktuelle iPads, iPhones und Browser** (ab iOS/Safari 15.4): eigene Darstellung für iPad quer, iPad hoch
   und iPhone, Ströme laufen als Bänder direkt von der Quelle zum Verbraucher, Verlauf der letzten 24 Stunden als Bilanz
   (oben Herkunft, unten Verwendung), Details per Antippen, hell und dunkel.

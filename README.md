@@ -31,6 +31,10 @@ Gedacht auch als **Vollbild-Anzeige an der Wand** – läuft auf alten iPads ab 
 3. Plugin öffnen. Wer smashm2 bis Version 1.2 genutzt hat, findet seine Einstellungen schon übernommen (siehe unten).
 
 Voraussetzung: LoxBerry ab 3.0 mit dem eingebauten MQTT Gateway. Für das Netz über den Home Manager: smashm2 ab 2.0.
+
+> **Hinweis:** smashm2 2.0 ist noch nicht veröffentlicht und folgt. Bis dahin unter Einstellungen → Netz ein MQTT-Topic oder
+> einen Loxone-Wert als Quelle wählen; mit smashm2 1.x bleibt die Standardeinstellung ohne Netzwerte.
+
 Das Plugin unterstützt **automatische Updates**.
 
 ## Umstieg von smashm2 1.x
@@ -82,6 +86,10 @@ Unter `http://<LoxBerry>/plugins/energyflow/` wählt der Browser selbst die pass
 
 Die moderne Ansicht hat eigene Dateien (`assets/modern.js`, `assets/modern.css`); beide nutzen dieselbe Datenquelle.
 Über den Knopf oben rechts lassen sich hell/dunkel und „Hängt an der Wand“ (Abdunkeln, Pixelverschiebung) je Gerät einstellen.
+
+![Moderne Ansicht auf dem iPad](docs/screenshots/modern-ipad.png)
+
+<img src="docs/screenshots/modern-iphone.png" alt="Moderne Ansicht auf dem iPhone" width="300">
 
 ## Wand-Tablet (auch altes iPad)
 
