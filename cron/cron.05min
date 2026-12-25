@@ -1,0 +1,4 @@
+#!/bin/bash
+# Watchdog: startet den energyflow-Daemon neu, falls er nicht läuft.
+REPLACELBPBINDIR/energyflow_ctl.sh check > /dev/null 2>&1
+exit 0
